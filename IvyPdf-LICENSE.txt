@@ -1,0 +1,30 @@
+IvyPdf 1.71 License Terms
+
+Copyright (c) IvyTools. All rights reserved.
+
+1. License grant and permitted use
+IvyTools ("Licensor") grants you a non-exclusive, non-transferable license to use IvyPdf Core, Layout and the Template Editor under the terms below. A separate written agreement with IvyTools takes precedence. Existing customers retain all rights granted under their existing agreements; these terms do not replace or restrict those rights.
+
+Personal & Evaluation is free for personal and noncommercial use and for commercial development, testing and evaluation. It excludes commercial production use.
+
+Commercial production use requires an active annual Standard Commercial License. All commercial licenses grant identical functionality and usage rights, including internal applications and ordinary hosted SaaS, with unlimited developers, applications, deployments and document processing. There are no machine restrictions.
+
+2. Updates and support
+Commercial licenses include software updates. Technical support is provided by email on a best-effort basis. We make every effort to help, but cannot guarantee response times.
+
+3. OEM and redistribution
+OEM and redistribution require a separate agreement. Contact IvyTools before distributing IvyPdf in applications installed in customers' environments, SDKs, libraries or developer-facing extraction APIs. Ordinary hosted SaaS is included in every commercial option. You may not otherwise distribute, sublicense, rent, lease or sell IvyPdf.
+
+4. Trust-based licensing
+There are no license keys, activation servers, machine restrictions or runtime expiry checks. You are responsible for honoring the license and holding the appropriate license. Applications must declare their license status once at startup; that declaration does not verify entitlement or grant a license. All statuses provide identical functionality.
+
+5. Restrictions and termination
+You may not modify or reverse engineer IvyPdf, except to the extent allowed by applicable law. Unauthorized use, copying or distribution is prohibited. This license terminates automatically if you fail to comply with its terms. Commercial production rights require an active annual license unless your separate agreement states otherwise.
+
+6. Disclaimer of warranty
+IvyPdf is provided "as-is" without any warranties, express or implied. Licensor disclaims all liability for damages resulting from the use of this software.
+
+7. Governing law
+This license is governed by the laws of the United States.
+
+Contact: https://ivytools.net/contact.html

@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- A complete worked example: extraction rules for financial statements (Rules/) and a pipeline around them (Program.cs).
+       It uses the IvyPdf.Layout package only - the NuGet source is samples/nuget.config. -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <LangVersion>latest</LangVersion>
+  </PropertyGroup>
+
+  <PropertyGroup>
+    <UseRepositoryProjects Condition="'$(UseRepositoryProjects)' == ''">false</UseRepositoryProjects>
+  </PropertyGroup>
+  <ItemGroup Condition="'$(UseRepositoryProjects)' != 'true'">
+    <PackageReference Include="IvyPdf.Layout" Version="1.71.0" />
+  </ItemGroup>
+  <ItemGroup Condition="'$(UseRepositoryProjects)' == 'true'">
+    <ProjectReference Include="../../src/IvyPdf.Layout/IvyPdf.Layout.csproj" />
+  </ItemGroup>
+
+</Project>
